@@ -1,0 +1,1 @@
+# sscmr-assets
